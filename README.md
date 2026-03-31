@@ -15,6 +15,11 @@ An intelligent receipt extraction and querying system that uses deep learning (L
 ✅ **Web UI** - User-friendly Gradio interface  
 ✅ **REST API** - FastAPI backend for programmatic access
 
+
+## ⚠️ Model Files
+The `cord-model/` folder is not included in this repo due to file size.
+Download/train the LayoutLMv3 model separately and place it in `cord-model/`.
+
 ## Project Structure
 
 ```
